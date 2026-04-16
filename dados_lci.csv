@@ -1,0 +1,4 @@
+origem,destino,recurso,energia_j,transformidade,tipo_no
+Fonte Solar,Refinaria,Luz Solar,1000,1.0,coproduto
+Refinaria,Produto A,Gasolina,500,0,coproduto
+Refinaria,Produto B,Residuo,200,0,coproduto
